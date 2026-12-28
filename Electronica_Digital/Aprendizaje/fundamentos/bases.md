@@ -151,12 +151,12 @@ La ***intensidad de corriente*** se mide en ***SERIE***. Lo que quiere decir que
 
 >En un circuito serie, la corriente del circuito es la misma que la que recorre todos sus receptores.
 
-Eso quiere decir que, en un tramo en serie del circuito, la intensidad es igual en todo el tramo en serie. $$I_{Total}=I_1=I_2=I_3$$
+Eso quiere decir que, en un tramo en serie del circuito, la intensidad es igual en todo el tramo en serie. I_{Total}=I_1=I_2=I_3
 ![img](img/intensidad_serie.svg)
 
 ### 2.3. Intensidad en un circuito en paralelo
 
-En un circuito paralelo, la corriente se divide en cada una de las ramas en función del consumo de cada uno de sus receptores. Así, la intensidad total es la suma de la intensidades parciales. $$I_{Total}=I_1+I_2+I_3$$
+En un circuito paralelo, la corriente se divide en cada una de las ramas en función del consumo de cada uno de sus receptores. Así, la intensidad total es la suma de la intensidades parciales. I_{Total}=I_1+I_2+I_3
 ![img](img/intensidad_paralelo 1.svg)
 
 En este caso, la intensidad se divide en función de la corriente que consuma el receptor de cada trama. Por ejemplo, si la intensidad total del circuito fuera de $3A$ y cada bombilla tomara $1A$ para funcionar. Los $3A$ del total se divide en $1A$ para cada tramo.
@@ -177,7 +177,7 @@ En un circuito serie, la tensión de la red se reparte entre cada uno de los rec
 
 >En esta caso, cada receptor produce una caída de tensión en sus bornes.
 
-$$V_{Total}=V_1+V_2+V_3$$
+V_{Total}=V_1+V_2+V_3
 ![img](img/voltaje_serie.svg)
 
 ### 3.3. Voltaje en un circuito en paralelo
@@ -186,7 +186,7 @@ En un circuito paralelo, las tensiones en los bornes de los receptores y la de l
 
 >Las tensiones parciales, independientemente del tipo de receptor y su potencia, son las mismas en todos ellos.
 
-$$V_{Total}=V_1=V_2=V_3$$
+V_{Total}=V_1=V_2=V_3
 ![img](img/voltaje_paralelo.svg)
 
 ---
@@ -216,7 +216,9 @@ Es importante tener en cuenta que para poder realizar la asociación de pilas y 
 
 ### 1.1. Asociación en serie
 
-La conexión en serie de pilas y baterías debe hacerse conectando el polo positivo de la primera pila con el polo negativo de la siguiente, y así sucesivamente, de forma que el conjunto se comporte como una sola batería, cuya tensión es la suma de las tensiones individuales de cada una de las pilas asociadas.$$V_{Total}=V_1+V_2+V_3$$ $$I_{Total}=I_1=I_2=I_3$$
+La conexión en serie de pilas y baterías debe hacerse conectando el polo positivo de la primera pila con el polo negativo de la siguiente, y así sucesivamente, de forma que el conjunto se comporte como una sola batería, cuya tensión es la suma de las tensiones individuales de cada una de las pilas asociadas.$$V_{Total}=V_1+V_2+V_3$$
+
+$$I_{Total}=I_1=I_2=I_3$$
 ![img](img/asociacion_serie.svg)
 En este caso, al estar conectadas en serie, la corriente que circula por el circuito es la misma que tiene cualquiera de las pilas individuales.
 
