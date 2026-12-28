@@ -231,11 +231,14 @@ $$V_{Total}=V_1+V_2+V_3$$
 $$I_{Total}=I_1=I_2=I_3$$
 
 ![img](img/asociacion_serie.svg)
+
 En este caso, al estar conectadas en serie, la corriente que circula por el circuito es la misma que tiene cualquiera de las pilas individuales.
 
 ### 1.2. Asociación en paralelo
 
-La conexión en paralelo se realiza uniendo todos los polos positivos en un punto común y todos los negativos en otro. De esta forma, el conjunto se comporta también como una sola batería, cuya tensión es la misma que la de cualquiera de ellas, pero, en este caso, la corriente entregada por el conjunto es la suma de las corrientes individuales de cada una de las baterías. $$V_{Total}=V_1=V_2=V_3$$
+La conexión en paralelo se realiza uniendo todos los polos positivos en un punto común y todos los negativos en otro. De esta forma, el conjunto se comporta también como una sola batería, cuya tensión es la misma que la de cualquiera de ellas, pero, en este caso, la corriente entregada por el conjunto es la suma de las corrientes individuales de cada una de las baterías.
+
+$$V_{Total}=V_1=V_2=V_3$$
 
 $$I_{Total}=I_1+I_2+I_3$$
 
