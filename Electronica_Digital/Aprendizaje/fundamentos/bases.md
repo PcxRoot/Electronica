@@ -216,7 +216,7 @@ Es importante tener en cuenta que para poder realizar la asociación de pilas y 
 
 ### 1.1. Asociación en serie
 
-La conexión en serie de pilas y baterías debe hacerse conectando el polo positivo de la primera pila con el polo negativo de la siguiente, y así sucesivamente, de forma que el conjunto se comporte como una sola batería, cuya tensión es la suma de las tensiones individuales de cada una de las pilas asociadas.$$V_{Total}=V_1+V_2+V_3$$$$I_{Total}=I_1=I_2=I_3$$
+La conexión en serie de pilas y baterías debe hacerse conectando el polo positivo de la primera pila con el polo negativo de la siguiente, y así sucesivamente, de forma que el conjunto se comporte como una sola batería, cuya tensión es la suma de las tensiones individuales de cada una de las pilas asociadas.$$V_{Total}=V_1+V_2+V_3$$ $$I_{Total}=I_1=I_2=I_3$$
 ![img](img/asociacion_serie.svg)
 En este caso, al estar conectadas en serie, la corriente que circula por el circuito es la misma que tiene cualquiera de las pilas individuales.
 
