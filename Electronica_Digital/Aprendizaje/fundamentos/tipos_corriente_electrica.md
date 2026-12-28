@@ -51,3 +51,26 @@ Cuando conectamos ese cable a una fuente de alimentación (como una pila), se im
 >Imaginemos un tubo lleno a rebosar de canicas. Si empujamos una canica por un extremo, en ese mismo instante sale otra por el extremo opuesto. Ninguna canica ha cruzado el tubo a gran velocidad; lo que ha viajado casi al instante es el **empujón**. En un cable pasa igual: cada electrón avanza físicamente muy despacio (fracciones de milímetro por segundo), pero el impulso eléctrico se propaga casi a la velocidad de la luz.
 
 La ley que hace posible esto, como vimos antes, es la ley fundamental de la electrostática. Como el polo negativo tiene un exceso de electrones (-) y el polo positivo tiene un déficit de electrones (quedando con carga neta positiva +), el polo negativo repele a los electrones libres que ya existen en el cable y el polo positivo tira de ellos atrayéndolos.
+
+
+>[!note]
+>*Curiosidad*
+>Como ya hemos dicho, los que se mueven son los electrones (*carga negativa*), físicamente la corriente sale del polo ***negativo*** (`-`) y viaja hacia el polo ***positivo*** (`+`).
+>
+>Nos obstante, antes de que se descubriera el electrón, se asumió que la corriente iba del polo ***positivo*** (`+`) al ***negativo*** (`-`). En todos los esquemas, libros y cálculos de electrónica se sigue utilizando este sentido por acuerdo universal, y todas las fórmulas funcionan exactamente igual.
+
+## 3. Tipos de corriente
+
+En función de como se produzca el movimiento de la corriente eléctrica, se pueden distinguir dos tipos de corriente: ***corriente continua*** y ***corriente alterna***.
+
+### 3.1. Corriente continua (⎓)
+
+>La ***corriente continua***, también denominada **CC** (o **DC**). se genera en baterías, pilas, paneles solares, fuentes de alimentación, etc.
+
+En un circuito de corriente continua el movimiento de cargas eléctricas se hace siempre en el mismo sentido. Es decir, solamente tiene una dirección. El movimiento de cargas (electrones) se hace desde el polo negativo al positivo.
+
+### 3.2. Corriente alterna (∿)
+
+>En la ***corriente alterna***, también denominada **CA** o (**AC**), el movimiento de las cargas se hace en ambos sentidos alternativamente.
+
+Las cargas se mueven en un segundo 50 veces en un sentido y 50 veces en otro, y se denomina ***frecuencia***. Así, la frecuencia de la red eléctrica es de 50Hz y el símbolo general de la corriente alterna es una *sinusoide*.
