@@ -46,7 +46,7 @@ Cuando conectamos ese cable a una fuente de alimentación (como una pila), se im
 2. El **polo positivo (+)** tiene falta de electrones y **tira** (atrae) de ellos.
 3. Los electrones libres dejan de vagar sin rumbo y empiezan a desplazarse ordenadamente en la misma dirección, saltando de átomo en átomo a lo largo del conductor. Ese desplazamiento ordenado es la ***corriente eléctrica***.
 
->[!info]
+>[!note]
 >*Analogía (Tubo de canicas)*
 >Imaginemos un tubo lleno a rebosar de canicas. Si empujamos una canica por un extremo, en ese mismo instante sale otra por el extremo opuesto. Ninguna canica ha cruzado el tubo a gran velocidad; lo que ha viajado casi al instante es el **empujón**. En un cable pasa igual: cada electrón avanza físicamente muy despacio (fracciones de milímetro por segundo), pero el impulso eléctrico se propaga casi a la velocidad de la luz.
 
