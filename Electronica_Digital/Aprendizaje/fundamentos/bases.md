@@ -130,28 +130,28 @@ Se dice que dos o más aparatos están conectados en paralelo cuando se unen tod
 
 La resistencia de mide en ***Ohmios*** $\Omega$, y cuanta mayor resistencia tenga un cuerpo, más difícil será para la corriente atravesarlo y viceversa. Este concepto es fundamental en la electrónica y la electricidad en sí, y debemos entender bien como funciona para evitar quemar componentes, o incluso aprovecharla para solucionar problemas físicos (como con las resistencias *pull-up* y *pull-down*).
 
-## 2. Intensidad de corriente ($A$)
+## 2.  de corriente ($A$)
 
->La cantidad de cargas que circulan por un circuito eléctrico por unidad de tiempo recibe el nombre de intensidad de corriente.
+>La cantidad de cargas que circulan por un circuito eléctrico por unidad de tiempo recibe el nombre de  de corriente.
 
 Se mide en ***Amperios*** $A$, aunque en muchos circuitos electrónicos es habitual usar la medida en ***miliamperios*** $mA$ e incluso ***microamperios*** $\mu A$.
 
-### 2.1. Medida de la intensidad de la corriente usando el Amperímetro
+### 2.1. Medida de la  de la corriente usando el Amperímetro
 
 Esto es fundamental. Muchas veces deberemos de medir la corriente de un circuito eléctrico o electrónico con un Amperímetro. Y si no sabemos como hacerlo, podemos estropear el dispositivo.
 
-La ***intensidad de corriente*** se mide en ***SERIE***. Lo que quiere decir que deberemos desconectar alguna parte del circuito para poder poner el Amperímetro en medio (como si fuera un cable más en serie).
+La *** de corriente*** se mide en ***SERIE***. Lo que quiere decir que deberemos desconectar alguna parte del circuito para poder poner el Amperímetro en medio (como si fuera un cable más en serie).
 
 ![img](img/amperimetro.svg)
 
 >[!note]
 >*El símbolo del Amperímetro es igual que el que se ve en el esquema, pero en vez de una M con una raya abajo, solo es una A.*
 
-### 2.2. La intensidad en un circuito en serie
+### 2.2. La  en un circuito en serie
 
 >En un circuito serie, la corriente del circuito es la misma que la que recorre todos sus receptores.
 
-Eso quiere decir que, en un tramo en serie del circuito, la intensidad es igual en todo el tramo en serie. 
+Eso quiere decir que, en un tramo en serie del circuito, la  es igual en todo el tramo en serie. 
 
 $$I_{Total}=I_1=I_2=I_3$$
 
@@ -159,7 +159,10 @@ $$I_{Total}=I_1=I_2=I_3$$
 
 ### 2.3. Intensidad en un circuito en paralelo
 
-En un circuito paralelo, la corriente se divide en cada una de las ramas en función del consumo de cada uno de sus receptores. Así, la intensidad total es la suma de la intensidades parciales. I_{Total}=I_1+I_2+I_3
+En un circuito paralelo, la corriente se divide en cada una de las ramas en función del consumo de cada uno de sus receptores. Así, la intensidad total es la suma de la intensidades parciales.
+
+$$I_{Total}=I_1+I_2+I_3$$
+
 ![img](img/intensidad_paralelo%201.svg)
 
 En este caso, la intensidad se divide en función de la corriente que consuma el receptor de cada trama. Por ejemplo, si la intensidad total del circuito fuera de $3A$ y cada bombilla tomara $1A$ para funcionar. Los $3A$ del total se divide en $1A$ para cada tramo.
