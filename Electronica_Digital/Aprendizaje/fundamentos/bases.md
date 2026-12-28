@@ -163,7 +163,7 @@ En un circuito paralelo, la corriente se divide en cada una de las ramas en func
 
 $$I_{Total}=I_1+I_2+I_3$$
 
-![img](img/intensidad_paralelo%201.svg)
+![img](img/intensidad_paralelo.svg)
 
 En este caso, la intensidad se divide en función de la corriente que consuma el receptor de cada trama. Por ejemplo, si la intensidad total del circuito fuera de $3A$ y cada bombilla tomara $1A$ para funcionar. Los $3A$ del total se divide en $1A$ para cada tramo.
 
